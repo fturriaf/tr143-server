@@ -1,0 +1,10 @@
+# Generated download test files — created by install.sh, too large for git
+*.bin
+
+# Runtime / deployment-local artifacts
+web/dashboard/data.json
+*.log
+
+# Python
+__pycache__/
+*.pyc

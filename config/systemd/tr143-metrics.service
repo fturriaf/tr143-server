@@ -1,0 +1,8 @@
+[Unit]
+Description=Regenerate TR-143 dashboard metrics from nginx logs
+
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+ExecStart=/usr/bin/python3 /usr/local/bin/tr143-metrics.py

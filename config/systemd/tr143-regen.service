@@ -1,0 +1,12 @@
+[Unit]
+Description=TR-143 dashboard on-demand metrics regeneration (localhost:8089)
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+ExecStart=/usr/bin/python3 /usr/local/bin/tr143-regen-server.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

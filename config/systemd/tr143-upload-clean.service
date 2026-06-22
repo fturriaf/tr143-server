@@ -1,0 +1,6 @@
+[Unit]
+Description=Purge TR-143 upload-diagnostics files (plain disk, no retention)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/systemd-tmpfiles --clean /etc/tmpfiles.d/tr143-upload.conf

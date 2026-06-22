@@ -1,0 +1,14 @@
+# Access control for TR-143 download/upload endpoints.
+# ALLOW only the CPE/test subnets below; refuse everything else.
+# Rules are evaluated top-down, first match wins; keep `deny all` last.
+#
+# EDIT THESE for your deployment. The installer copies this file to
+# /etc/nginx/tr143-access.conf only if that file does not already exist,
+# so your live allowlist is never overwritten on upgrade.
+#
+# allow 203.0.113.0/24;   # example: a CPE/test subnet
+# allow 198.51.100.10;    # example: a single test client
+
+# Default: allow nothing until you add your subnets above.
+# (Comment out `deny all` and add `allow all;` only for a throwaway lab box.)
+deny all;
